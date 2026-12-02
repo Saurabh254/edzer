@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "api_url": {
+      "label": "API Endpoint URL",
+      "description": "OpenAI-compatible /v1/chat/completions URL (defaults to local llama-server on :8081; also works with OpenAI, Groq, etc.)."
+    },
+    "model": {
+      "label": "Model",
+      "description": "Model identifier (defaults to 'bonsai' for local llama-server, or e.g. gpt-4o-mini for cloud APIs)."
+    },
+    "api_key": {
+      "label": "API Key (Optional)",
+      "description": "Bearer token for cloud LLM providers. Leave empty for local models."
+    },
+    "system_prompt": {
+      "label": "System Prompt",
+      "description": "Base instruction prepended to every writing transformation."
+    },
+    "temperature": {
+      "label": "Temperature",
+      "description": "Sampling temperature (0.0 = deterministic, 2.0 = creative)."
+    },
+    "auto_load_clipboard": {
+      "label": "Load Clipboard on Open",
+      "description": "Automatically populate the input box from the clipboard when the panel opens."
+    },
+    "auto_copy_result": {
+      "label": "Auto-Copy Result",
+      "description": "Automatically copy the generated text to the clipboard when finished."
+    },
+    "quick_action": {
+      "label": "Shortcut Quick Action",
+      "description": "Preset automatically run and replaced when triggered via the edit-selection shortcut.",
+      "options": {
+        "proofread": "Proofread",
+        "rewrite": "Rewrite",
+        "concise": "Concise",
+        "expand": "Expand",
+        "professional": "Professional",
+        "summarize": "Summarize"
+      }
+    }
+  }
+}

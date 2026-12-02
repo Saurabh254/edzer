@@ -1,0 +1,98 @@
+id = "edzer/edzer"
+name = "Edzer"
+version = "0.1.0"
+plugin_api = 43
+author = "edzer"
+license = "MIT"
+icon = "sparkles"
+description = "Lightweight ProseFlow-inspired AI writing assistant panel and shortcut for Noctalia Shell."
+tags = ["ai", "writing", "productivity", "llm"]
+
+[[setting]]
+key = "api_url"
+type = "string"
+default = "http://127.0.0.1:8081/v1/chat/completions"
+label_key = "settings.api_url.label"
+description_key = "settings.api_url.description"
+
+[[setting]]
+key = "model"
+type = "string"
+default = "bonsai"
+label_key = "settings.model.label"
+description_key = "settings.model.description"
+
+[[setting]]
+key = "api_key"
+type = "string"
+default = ""
+label_key = "settings.api_key.label"
+description_key = "settings.api_key.description"
+
+[[setting]]
+key = "system_prompt"
+type = "string"
+default = "You are a concise, accurate writing assistant. Return only the transformed text without extra commentary unless asked."
+label_key = "settings.system_prompt.label"
+description_key = "settings.system_prompt.description"
+advanced = true
+
+[[setting]]
+key = "temperature"
+type = "double"
+default = 0.3
+min = 0.0
+max = 2.0
+step = 0.1
+label_key = "settings.temperature.label"
+description_key = "settings.temperature.description"
+advanced = true
+
+[[setting]]
+key = "auto_load_clipboard"
+type = "bool"
+default = true
+label_key = "settings.auto_load_clipboard.label"
+description_key = "settings.auto_load_clipboard.description"
+
+[[setting]]
+key = "auto_copy_result"
+type = "bool"
+default = false
+label_key = "settings.auto_copy_result.label"
+description_key = "settings.auto_copy_result.description"
+
+[[setting]]
+key = "quick_action"
+type = "select"
+default = "proofread"
+label_key = "settings.quick_action.label"
+description_key = "settings.quick_action.description"
+options = [
+  { value = "proofread", label_key = "settings.quick_action.options.proofread" },
+  { value = "rewrite", label_key = "settings.quick_action.options.rewrite" },
+  { value = "concise", label_key = "settings.quick_action.options.concise" },
+  { value = "expand", label_key = "settings.quick_action.options.expand" },
+  { value = "professional", label_key = "settings.quick_action.options.professional" },
+  { value = "summarize", label_key = "settings.quick_action.options.summarize" },
+]
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 560
+height = 580
+placement = "floating"
+position = "center"
+layer = "overlay"
+keyboard_focus = "on_demand"
+dismiss_on_outside_click = true
+capture_keys = ["Escape", "Ctrl+Return", "Ctrl+R", "Ctrl+1", "Ctrl+2", "Ctrl+3", "Ctrl+4", "Ctrl+5", "Ctrl+6"]
+
+[[shortcut]]
+id = "shortcut"
+entry = "shortcut.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
