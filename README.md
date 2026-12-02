@@ -36,7 +36,7 @@ Open **Noctalia Settings → Plugins → Edzer**:
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| `api_url` | `http://127.0.0.1:8081/v1/chat/completions` | OpenAI-compatible chat completions URL (`llama-server`, OpenAI, Groq, etc.) |
+| `api_url` | `http://127.0.0.1:18081/v1/chat/completions` | OpenAI-compatible chat completions URL (`llama-server`, OpenAI, Groq, etc.) |
 | `model` | `bonsai` | Model name (`bonsai` for local `llama-server`, or e.g. `gpt-4o-mini` for cloud APIs) |
 | `api_key` | `""` | Bearer token (leave empty for local models) |
 | `system_prompt` | Concise assistant prompt | Base system instruction |
@@ -50,7 +50,7 @@ Open **Noctalia Settings → Plugins → Edzer**:
 **Prism ML Bonsai** GGUF models run directly via `llama-server` with low memory usage and no `api_key`:
 
 ```bash
-llama-server -hf prism-ml/Bonsai-8B-gguf --host 127.0.0.1 --port 8081 -c 2048 -ngl 99
+llama-server -hf prism-ml/Bonsai-8B-gguf --host 127.0.0.1 --port 18081 -c 2048 -ngl 99
 ```
 
 Reasoning `<think>...</think>` blocks are automatically stripped so only the clean transformed text is shown and copied.

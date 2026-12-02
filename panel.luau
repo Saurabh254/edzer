@@ -322,7 +322,7 @@ end
 local function normalizeApiUrl(rawUrl: string): string
 	local url = noctalia.string.trim(rawUrl or "")
 	if url == "" then
-		return "http://127.0.0.1:8081/v1/chat/completions"
+		return "http://127.0.0.1:18081/v1/chat/completions"
 	end
 	-- Strip trailing slash
 	if string.sub(url, -1) == "/" then

@@ -2,7 +2,7 @@
   "settings": {
     "api_url": {
       "label": "API Endpoint URL",
-      "description": "OpenAI-compatible /v1/chat/completions URL (defaults to local llama-server on :8081; also works with OpenAI, Groq, etc.)."
+      "description": "OpenAI-compatible /v1/chat/completions URL (defaults to local llama-server on :18081; also works with OpenAI, Groq, etc.)."
     },
     "model": {
       "label": "Model",
